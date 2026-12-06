@@ -1,0 +1,10 @@
+{
+  "profiles": [
+    {
+      "name": "default",
+      "secret": "__SECRET__",
+      "backend": "127.0.0.1:__MT_PORT__",
+      "carrier_mode": "https"
+    }
+  ]
+}
